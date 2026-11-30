@@ -1,11 +1,11 @@
 ### What The Mod Does
-Alternative download: [Gamebanana](https://gamebanana.com/mods/722853)
+Primary download: [Gamebanana](https://gamebanana.com/mods/722853)
 
 Removes clutter and improves performance by disabling various particles.
 
-If you're unsure what to download, get this: [all/pak02_dir.vpk](https://raw.githubusercontent.com/Sqooky/OptimizationLock/refs/heads/main/Various%20Addons%20Relating%20to%20Performance/Clutter%20be%20Gone/all/pak02_dir.vpk)
+If you're unsure what to download, get this: [pak02_dir.vpk](https://raw.githubusercontent.com/Sqooky/OptimizationLock/refs/heads/main/Various%20Addons%20Relating%20to%20Performance/Clutter%20be%20Gone/pak02_dir.vpk)
 
-Explanation of different folders:
+This mod was created by laund, and I am merely redistributing her work in the context of this project. That being said on the gamebanana there are a wide variety of presets which can be seen below. For the sake of my own sanity and ability to move a massive quantity of files, on this github I am only distributing the singular "all" file which includes everything listed below.
 
 | file | contains | description |
 | - | - | - |
